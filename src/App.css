@@ -1,0 +1,207 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #25352b;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  background: white;
+  box-shadow: 0 2px 10px #00000012;
+}
+
+.navbar h2 {
+  color: #278448;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #25352b;
+}
+
+button {
+  background: #278448;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.hero {
+  text-align: center;
+  padding: 110px 20px;
+  background: #edf7ed;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 18px;
+}
+
+.hero p {
+  margin-bottom: 25px;
+}
+
+.products {
+  padding: 65px 7%;
+  text-align: center;
+}
+
+.products > p {
+  margin-top: 12px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.product-card {
+  padding: 30px;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+}
+
+.product-image {
+  font-size: 55px;
+  margin-bottom: 15px;
+}
+
+.product-card p {
+  margin: 15px;
+  color: #278448;
+}
+
+.farmer {
+  text-align: center;
+  padding: 65px 20px;
+  background: #f2f7ef;
+}
+
+.farmer p {
+  margin: 18px;
+}
+
+footer {
+  padding: 25px;
+  text-align: center;
+  background: #25352b;
+  color: white;
+}
+
+@media (max-width: 700px) {
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.location-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.location-section h2 {
+  margin-bottom: 15px;
+}
+
+.location-section select {
+  display: block;
+  width: 320px;
+  max-width: 90%;
+  padding: 14px;
+  margin: 15px auto;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: white;
+  font-size: 16px;
+}
+
+.location-result {
+  margin: 25px auto;
+  padding: 20px;
+  max-width: 500px;
+  background: #edf7ed;
+  border-radius: 10px;
+  color: #278448;
+}
+
+.product-card {
+  background: white;
+  box-shadow: 0 3px 12px #00000010;
+}
+
+.product-card h3 {
+  margin-bottom: 12px;
+}
+
+.product-card p {
+  margin: 10px 0;
+}
+
+.cart-section button:disabled {
+  background: #999;
+  cursor: not-allowed;
+}
+
+.farmer-portal {
+  padding: 60px 20px;
+  text-align: center;
+  background: #f2f7ef;
+}
+
+.farmer-portal form {
+  max-width: 450px;
+  margin: 25px auto;
+}
+
+.farmer-portal input {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  margin: 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.farmer-product {
+  max-width: 450px;
+  margin: 15px auto;
+  padding: 18px;
+  background: white;
+  border-radius: 8px;
+  text-align: left;
+}
